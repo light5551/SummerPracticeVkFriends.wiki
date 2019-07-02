@@ -1,0 +1,1 @@
+ссылка для получения [токена](https://vk.com/dev/client_cred_flow)
