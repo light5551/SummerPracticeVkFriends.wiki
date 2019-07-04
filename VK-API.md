@@ -4,7 +4,7 @@ VkAPI vk = new VkAPI();
 // id of user
 int userID = <some id>;
 // get json
-String response = vk.getUserFriends(userID, requestArgs);
+String response = vk.getUserFriends(userID, {"photo50", "education"});
 ArrayList<VKUser> list;
 list = vk.parseFriendsJson(response);// json -> ArrayList
 
